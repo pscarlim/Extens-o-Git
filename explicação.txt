@@ -1,0 +1,8 @@
+Nomes | RA | Turma:
+    Mateus Juroski Gavet | 26009108-2 | Análise e Desenvolvimento de Sistemas Noturno
+    Klisman Gabriel Bourscheidt | 26008404-2 | Análise e Desenvolvimento de Sistemas Noturno
+    Paulo Henrique Sordo Carlim | 26005480-2 | Análise e Desenvolvimento de Sistemas Noturno
+
+Atividade 1: Escrevam um resumo de até 100 palavras explicando a diferença básica entre repositório local e repositório nuvem, tema abordado na aula
+
+    Em resumo o repositório local fica em um meio fisico pessoal e o repositório nuvem em um servidor dedicado a isso para que tenha mais confiabilidade de nao perder os dados.

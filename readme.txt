@@ -1,0 +1,1 @@
+Breve explicacao, sobre a diferente entra Repositorio Local e Repositorio em Nuvem.
